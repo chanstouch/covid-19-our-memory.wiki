@@ -1,6 +1,7 @@
 ![Stanley_Kubrick.img](https://i.guim.co.uk/img/media/dbc4567095cf14fd22a0427debbe422e2ed2f99c/0_212_2600_1560/master/2600.jpg?width=620&quality=45&auto=format&fit=max&dpr=2&s=a2efd76020cc20dac7e13eaa7bf0a7f7)
 
 ****__“The very meaningless of life forces man to create his own meaning.” - Stanley Kubrick(1928. 7.26. – 1999. 3. 7.)
+
 “The very meaningless of data forces us to create our code.” - Caley_Economy(1997. 1. 8. ~)__****
 
 우리는 무의미했던 경제적 데이터를 모아 하나의 의미를 만들려고 했다. 그 중 팀의 목표인 ‘우리의 기억Our Memory’에 어떤 주제가 적합할지 고민했다. 그중 코로나가 우리에게 가장 큰 영향을 미쳤다고 생각한 고용, 소비, 주식을 위주로 분석을 진행했다. 데이터는 주로 통계청, 한국거래소, 한국은행, 뉴스기사에서 발표된 것을 중심으로 사용했다. 고용은 산업별, 소비는 업종별, 주식은 투자자 및 기간별로 나누어 분석했다.
